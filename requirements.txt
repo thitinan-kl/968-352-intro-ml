@@ -1,0 +1,30 @@
+# Core numerical & data
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+
+# Classical machine learning
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.1
+
+# Visualisation
+matplotlib>=3.8
+seaborn>=0.13
+
+# Deep learning (choose one)
+tensorflow>=2.15
+# torch>=2.2
+# torchvision>=0.17
+
+# NLP and transformers (Chapter 6)
+transformers>=4.36
+tokenizers>=0.15
+
+# Notebook environment
+jupyterlab>=4.0
+ipykernel>=6.28
+ipywidgets>=8.1
+
+# Utilities
+tqdm>=4.66

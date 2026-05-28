@@ -1,0 +1,47 @@
+# Byte-compiled / optimised / DLL
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model / data artefacts (push only small example datasets)
+*.h5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.tflite
+*.onnx
+mlruns/
+wandb/
+
+# Local logs / outputs
+logs/
+output/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
